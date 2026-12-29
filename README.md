@@ -1,5 +1,12 @@
 # Exams Management
 
+## Screenshots
+
+![Home screen](screenshots/home.png)
+
+![Mobile view](screenshots/mobile.png)
+
+
 A simple exams management web app with role-based access for **Admin** and **Enseignant** (teacher).
 
 Repository: `https://github.com/nourhb/Exams_managment.git`
